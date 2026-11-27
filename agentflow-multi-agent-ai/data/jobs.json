@@ -1,0 +1,120 @@
+[
+  {
+    "id": "JOB001",
+    "title": "AI Engineer Intern",
+    "company": "Northstar Labs (Sample)",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "FastAPI"
+    ],
+    "description": "Build Python services for LLM-powered assistants, retrieval augmented generation and evaluation."
+  },
+  {
+    "id": "JOB002",
+    "title": "Machine Learning Intern",
+    "company": "DataSpring (Sample)",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "SQL",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "description": "Prepare datasets, train classification models and evaluate model performance."
+  },
+  {
+    "id": "JOB003",
+    "title": "NLP Research Intern",
+    "company": "LanguageWorks (Sample)",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "Python",
+      "NLP",
+      "Deep Learning",
+      "PyTorch",
+      "Embeddings"
+    ],
+    "description": "Experiment with text embeddings, semantic retrieval and natural language processing."
+  },
+  {
+    "id": "JOB004",
+    "title": "Backend Developer Intern",
+    "company": "CloudRoute (Sample)",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "REST API",
+      "SQL",
+      "Docker"
+    ],
+    "description": "Develop backend APIs, database integrations, testing and containerized services."
+  },
+  {
+    "id": "JOB005",
+    "title": "Generative AI Intern",
+    "company": "PromptForge (Sample)",
+    "location": "Remote",
+    "experience_level": "Fresher",
+    "skills": [
+      "Python",
+      "LLM",
+      "Prompt Engineering",
+      "LangChain",
+      "RAG"
+    ],
+    "description": "Prototype LLM workflows, structured outputs, tool use and retrieval systems."
+  },
+  {
+    "id": "JOB006",
+    "title": "Data Analyst Intern",
+    "company": "MetricTree (Sample)",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "NumPy"
+    ],
+    "description": "Analyze datasets, write SQL queries and communicate insights."
+  },
+  {
+    "id": "JOB007",
+    "title": "Computer Vision Intern",
+    "company": "VisionStack (Sample)",
+    "location": "Pune",
+    "experience_level": "Intern",
+    "skills": [
+      "Python",
+      "Computer Vision",
+      "PyTorch",
+      "Deep Learning"
+    ],
+    "description": "Build and evaluate image classification and object detection prototypes."
+  },
+  {
+    "id": "JOB008",
+    "title": "AI Platform Intern",
+    "company": "VectorNest (Sample)",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Python",
+      "FAISS",
+      "Embeddings",
+      "Docker",
+      "FastAPI"
+    ],
+    "description": "Build vector retrieval services and scalable APIs for AI products."
+  }
+]
